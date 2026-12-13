@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="trip.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>your trip</title>
+</head>
+<body>
+    <nav>
+            <ul>
+                <li><a href="home.html">home</a></li>
+            <li><a href="food.html">food </a></li>
+            <li><a href="attraction.html"> attraction</a></li>
+            <li><a href="music.html">music</a></li>
+            <li>trip</li>
+            <li><a href="index.html">go back to portofolio</a>
+            </li>
+            </ul>
+        </nav>
+    
+    <video autoplay muted loop id="video">
+    <source src="pyramids.mp4" type="video/mp4">
+ </video>  
+ 
+    <form >
+        <h1>prepare yourself to travel with us</h1>
+        <div class="main">
+            <div>
+                <label>full name</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>email</label>
+                <input type="email">
+            </div>
+            <div>
+                <label>phone number</label>
+                <input type="number">
+            </div>
+            <div class="gender">
+                <label>
+                    gender
+                </label>
+                <div>
+                    <input type="radio" name="gender" id="male" value="male">
+<label  class="inline">male</label>
+                </div>
+                <div>
+                    <input type="radio" name="gender" id="female" value="female">
+<label class="inline">female</label>
+                </div>
+            </div>
+            <div>
+                <label>departure date
+                </label>
+                <input type="date">
+            </div>
+             <div>
+                <label>arriving date
+                </label>
+                <input type="date">
+            </div>
+            <div>
+                <label>passport</label>
+                <input type="file">
+            </div>
+            <div>
+                <label>choose your destenation</label>
+                <select name="cities">
+<option value="">choose one city</option>
+<option value="luxor">luxor</option>
+<option value="sharm al shiekh">sharm al shiekh</option>
+<option value="hurgada">hurgada</option>
+                </select>
+            </div>
+            <div>
+                <label>Pls put a picture about where you want to go
+                </label>
+                <input type="file">
+            </div>
+        </div>
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+    
+</body>
+</html>
